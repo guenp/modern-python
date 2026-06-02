@@ -1,6 +1,6 @@
 # mypackage
 
-[![CI](https://github.com/you/mypackage/actions/workflows/ci.yml/badge.svg)](https://github.com/you/mypackage/actions/workflows/ci.yml)
+[![CI](https://github.com/guenp/modern-python/actions/workflows/ci.yml/badge.svg)](https://github.com/guenp/modern-python/actions/workflows/ci.yml)
 
 A modern Python package scaffold.
 
